@@ -47,6 +47,7 @@
     --destructive: #EF4444;
     --destructive-foreground: #FFFFFF;
     --border: #3a3a3a;
+    align-items: center;
 }
 
 .dark {
