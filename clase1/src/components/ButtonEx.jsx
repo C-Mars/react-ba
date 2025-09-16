@@ -4,7 +4,11 @@ import AlertEj from "./AlertEj";
 const ButtonEx = ({ texto }) => {
   // AlertEj()
   const aletEj = () => {
-    alert("Salió");
+    if (texto === "Explorar proyecto") {
+      console.log(texto);
+    } else {
+      alert("Salió");
+    }
   };
   return (
     <Button className="m-2" onClick={aletEj}>
