@@ -4,7 +4,7 @@ import ButtonEx from "./ButtonEx";
 
 function Tarjeta({ titulo, descripcion, botonTexto }) {
   return (
-    <Card>
+    <Card className="m-2">
       <Card.Header>
         <Card.Title>{titulo}</Card.Title>
         <Card.Description>{descripcion}</Card.Description>

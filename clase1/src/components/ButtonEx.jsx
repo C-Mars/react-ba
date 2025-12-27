@@ -1,15 +1,20 @@
-
 import { Button } from "@/components/retroui/Button";
 import AlertEj from "./AlertEj";
 
-
-
 const ButtonEx = ({ texto }) => {
   // AlertEj()
-  const aletEj = ()=>{alert("Salió")};
+  const aletEj = () => {
+    if (texto === "Explorar proyecto") {
+      console.log(texto);
+    } else {
+      alert("Salió");
+    }
+  };
   return (
-  <Button onClick={aletEj} >{texto}</Button>
-);
-}
+    <Button className="m-2" onClick={aletEj}>
+      {texto}
+    </Button>
+  );
+};
 
 export default ButtonEx;
